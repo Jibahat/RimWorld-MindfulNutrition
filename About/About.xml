@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>MindfulNutrition</name>
+  <author>IOD</author>
+  <packageId>iod.mindfulnutrition</packageId>
+  <supportedVersions>
+    <li>1.5</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>skyarkhangel.HSK</li>
+  </loadAfter>
+  <description>Enhances food management by displaying consumption mood effects and providing a smart filter to prevent pawns from eating penalty-inducing food.
+  - Mood Info: Displays clear status (Enjoyable, Neutral, or Penalty) in the item's info card.
+  - Smart Filter: Adds a toggle to stockpiles and food policies to easily allow or disallow all food that causes mood penalties (like raw meat).
+  - HSK Ready: Fully compatible with Hardcore SK and RimWorld 1.5.</description>
+</ModMetaData>

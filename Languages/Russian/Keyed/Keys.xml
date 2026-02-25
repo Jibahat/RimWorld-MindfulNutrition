@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FMS_ConsumptionEffect>Вкус</FMS_ConsumptionEffect>
+  <FMS_StatusEnjoyable>Приятно</FMS_StatusEnjoyable>
+  <FMS_StatusNeutral>Нейтрально</FMS_StatusNeutral>
+  <FMS_StatusPenalty>Противно</FMS_StatusPenalty>
+  <FMS_DescEnjoyable>Эта еда очень вкусная и поднимет настроение при употреблении.</FMS_DescEnjoyable>
+  <FMS_DescNeutral>Обычная еда. Не вызывает ни радости, ни отвращения.</FMS_DescNeutral>
+  <FMS_DescPenalty>Гадость. Залог плохого настроения.</FMS_DescPenalty>
+  <FMS_FilterLabel>разрешить невкусную еду</FMS_FilterLabel>
+</LanguageData>

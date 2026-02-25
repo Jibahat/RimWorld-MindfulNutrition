@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FMS_ConsumptionEffect>Consumption Mood Effect</FMS_ConsumptionEffect>
+  <FMS_StatusEnjoyable>Enjoyable</FMS_StatusEnjoyable>
+  <FMS_StatusNeutral>Neutral</FMS_StatusNeutral>
+  <FMS_StatusPenalty>Disgusting</FMS_StatusPenalty>
+  <FMS_DescEnjoyable>This food is delicious and provides a mood boost.</FMS_DescEnjoyable>
+  <FMS_DescNeutral>Standard food. No major benefits or penalties.</FMS_DescNeutral>
+  <FMS_DescPenalty>Consuming this will cause a negative mood penalty.</FMS_DescPenalty>
+  <FMS_FilterLabel>allow food with mood penalty</FMS_FilterLabel>
+</LanguageData>
